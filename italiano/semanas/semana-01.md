@@ -90,3 +90,13 @@ Cada erro vira uma pequena lição. O objetivo é não repetir o mesmo erro duas
 ### Erros de hoje (2026-12-02)
 Os erros de hoje já estão na tabela de "Frases do aluno e correções" acima.
 Para os próximos dias, envie suas frases e eu registro aqui, na seção do dia.
+
+---
+
+## Algo novo e útil (dia a dia)
+
+### 2026-12-02
+- **Palavra nova:** *annotare* (italiano) = anotar.
+- **Em inglês:** to write down, to note down, to jot down.
+- **Exemplo:** *Devo annotare l'indirizzo.* (I need to write down the address.)
+- **Dica:** palavras parecidas com o português ajudam, mas confira sempre o sentido.
