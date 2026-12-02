@@ -106,3 +106,8 @@ Para os próximos dias, envie suas frases e eu registro aqui, na seção do dia.
 - **Resposta:** *per la conversazione* (for the conversation).
 - **Exemplo:** *Grazie per la conversazione!* (Thanks for the conversation!)
 - **Dica:** "per" + artigo: per la (feminino), per il (masculino), per lo / per l'.
+
+### 2026-12-02 (terceira entrada do dia)
+- **Despedidas novas:** ci vediamo (até mais), a domani (até amanhã), a presto (até logo), a dopo (até depois).
+- **Exemplo:** *Ciao, ci vediamo domani!* (Bye, see you tomorrow!)
+- **Dica:** *ci vediamo* é informal; *a domani* funciona em qualquer situação.
