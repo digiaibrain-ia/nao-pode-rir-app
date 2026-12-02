@@ -1,15 +1,47 @@
 # Semana 1
 
-Período: 2026-11-27 a 2026-12-03 (início aproximado, cerca de 5 dias de estudo)
+Período: 2026-11-27 a 2026-12-03 (início aproximado)
 
-## Tópicos desta semana
+## Dia 1: 2026-12-02
+
+### O que o aluno aprendeu (cerca de 5 dias)
+- Saudações: ciao, buongiorno, buonasera, come stai?
+- Frases úteis: mi chiamo..., sono brasiliano, vorrei un cappuccino, devo andare
+- Perguntas: dov'è la stazione?, a che ora inizia il corso?, c'è un ragazzo qui?
+- Gostos: mi piace studiare le lingue
+- Artigos: il (masculino), la (feminino)
+- Música: "Bella ciao" (aprendido), "Cosa mi fai" (ouvindo)
+
+### Frases do aluno e correções
+| Frase do aluno | Correção | Motivo |
+|---|---|---|
+| me chiamo Diogo | mi chiamo Diogo | "mi", não "me" |
+| io sono brasiliano | sono brasiliano | "io" não é necessário |
+| Me piace studio parlares | Mi piace studiare le lingue | verbo no infinitivo depois de "piace" |
+| Devo. | Devo andare. | "devo" precisa de outro verbo |
+| A che ora iniziare il rapina? | A che ora inizia il corso? | "rapina" = roubo; "corso" = aula |
+| Dov'e il estazione | Dov'è la stazione? | "stazione" é feminino |
+| C`e un rapazzio qua? | C'è un ragazzo qui? | ortografia e vocabulário |
+
+### Pontos a lembrar
+- "Mi" vem antes do verbo: mi chiamo, mi piace.
+- Verbos no infinitivo: -are (studiare), -ere, -ire.
+- Artigo com substantivo: il treno, la stazione.
+- Acentos: è (não e), c'è (com apóstrofo).
+
+---
+
+## Acumulado (semanas anteriores + esta)
+Esta é a primeira semana, então o acumulado é igual à lista acima.
+
+### Tópicos
 - Saudações e apresentações
 - Pedidos no café (vorrei...)
 - Perguntas básicas (dov'è, a che ora, c'è)
 - Artigos definidos: il / la
 - Verbos: mi chiamo, sono, devo, piace + infinitivo
 
-## Palavras e frases desta semana
+### Palavras e frases
 - ciao, buongiorno, buonasera, come stai?
 - mi chiamo, sono brasiliano
 - vorrei un cappuccino, per favore
@@ -19,14 +51,13 @@ Período: 2026-11-27 a 2026-12-03 (início aproximado, cerca de 5 dias de estudo
 - c'è un ragazzo qui?
 - mi piace studiare le lingue
 
-## Erros mais comuns
+### Erros mais comuns
 - "me" em vez de "mi"
 - esquecer o verbo depois de "devo"
 - artigo errado com substantivos (la stazione, não "il stazione")
 - acentos (è, não e)
 
-## Acumulado (semanas anteriores + esta)
-Esta é a primeira semana, então o acumulado é igual à lista acima.
+---
 
 ## Meta para a próxima semana
 - Usar "Oggi..." em frases diárias
