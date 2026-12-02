@@ -62,3 +62,31 @@ Esta é a primeira semana, então o acumulado é igual à lista acima.
 ## Meta para a próxima semana
 - Usar "Oggi..." em frases diárias
 - Estudar o presente dos verbos -are (parlare, studiare, lavorare)
+
+---
+
+## Erros e como trabalhar com eles (método)
+
+Cada erro vira uma pequena lição. O objetivo é não repetir o mesmo erro duas vezes.
+
+### Como registrar um erro
+1. **O que eu escrevi** (frase errada)
+2. **A forma certa** (frase corrigida)
+3. **A regra** (uma linha, em português ou inglês simples)
+4. **Frase nova** (eu escrevo uma frase própria com a forma certa)
+
+### Categorias de erro (para ver o padrão)
+- **Vocabulário:** palavra errada ou com sentido diferente (ex.: "rapina" = roubo)
+- **Ortografia e acento:** é / e, c'è, apóstrofo
+- **Gênero:** il / la (ex.: la stazione)
+- **Verbo:** esquecer o segundo verbo (devo andare) ou o infinitivo (piace studiare)
+- **Pronome:** "me" em vez de "mi"
+
+### Revisão (repetição espaçada)
+- **Dia seguinte:** rever a correção do dia anterior em voz alta.
+- **3 dias depois:** escrever a frase correta de memória.
+- **Fim da semana:** se o mesmo erro aparecer 2 vezes, ele vai para a lista "Erros mais comuns" e recebe um exercício extra.
+
+### Erros de hoje (2026-12-02)
+Os erros de hoje já estão na tabela de "Frases do aluno e correções" acima.
+Para os próximos dias, envie suas frases e eu registro aqui, na seção do dia.
