@@ -100,3 +100,9 @@ Para os próximos dias, envie suas frases e eu registro aqui, na seção do dia.
 - **Em inglês:** to write down, to note down, to jot down.
 - **Exemplo:** *Devo annotare l'indirizzo.* (I need to write down the address.)
 - **Dica:** palavras parecidas com o português ajudam, mas confira sempre o sentido.
+
+### 2026-12-02 (segunda entrada do dia)
+- **Pergunta do aluno:** como dizer "pela conversa" em italiano?
+- **Resposta:** *per la conversazione* (for the conversation).
+- **Exemplo:** *Grazie per la conversazione!* (Thanks for the conversation!)
+- **Dica:** "per" + artigo: per la (feminino), per il (masculino), per lo / per l'.
