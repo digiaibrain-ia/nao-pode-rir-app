@@ -111,3 +111,6 @@ Para os próximos dias, envie suas frases e eu registro aqui, na seção do dia.
 - **Despedidas novas:** ci vediamo (até mais), a domani (até amanhã), a presto (até logo), a dopo (até depois).
 - **Exemplo:** *Ciao, ci vediamo domani!* (Bye, see you tomorrow!)
 - **Dica:** *ci vediamo* é informal; *a domani* funciona em qualquer situação.
+
+### 2026-12-02 (resumo da prática)
+- **Palavras que funcionaram hoje:** ciao, ci vediamo, domani, a domani.
